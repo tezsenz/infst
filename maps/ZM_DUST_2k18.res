@@ -1,0 +1,9 @@
+maps/ZM_DUST_2k18.res
+maps/ZM_DUST_2k18.bsp
+maps/ZM_DUST_2k18.txt
+gfx/env/Desbk.tga
+gfx/env/Desdn.tga
+gfx/env/Desft.tga
+gfx/env/Deslf.tga
+gfx/env/Desrt.tga
+gfx/env/Desup.tga

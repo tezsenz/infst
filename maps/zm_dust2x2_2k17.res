@@ -1,0 +1,1 @@
+models/deadbody1.mdl
